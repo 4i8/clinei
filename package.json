@@ -67,6 +67,6 @@
     "@typescript-eslint/eslint-plugin": "^5.52.0",
     "eslint-formatter-pretty": "^4.1.0",
     "prettier": "^2.8.4",
-    "tsup": "^6.6.3"
+    "tsup": "^9.0.0"
   }
 }
